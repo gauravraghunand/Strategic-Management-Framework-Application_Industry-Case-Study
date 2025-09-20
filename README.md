@@ -15,3 +15,5 @@ Results: Comparative study of three global firms’ strategies, highlighting bes
 🛠 Skills & Tools
 
 Strategic Management • Industry & Market Analysis • Corporate Strategy • Business Frameworks • Competitive Intelligence • Technology Strategy
+
+📄 Repository includes the full report (Team3_FP4_120124.pdf).
